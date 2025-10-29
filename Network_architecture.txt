@@ -1,0 +1,23 @@
+Week 4 - Network architecture
+
+
+
+CIDR block: 10.35.0.0/16, Region: United States (N. Virginia)
+
+
+public subnet: United States (Ohio)
+
+10.35.1.0/24
+10.35.2.0/24
+10.35.3.0/24
+
+
+Private subnet: United States (N. Virginia)
+
+10.35.11.0/24
+10.35.12.0/24
+10.35.13.0/24
+10.35.14.0/24
+10.35.15.0/24
+10.35.16.0/24
+
